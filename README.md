@@ -83,3 +83,7 @@ your nvim config out of it.
 
 - No ligatures: text is drawn cell by cell
 - Floating windows are composited by nvim, so they get no effects of their own
+
+## License
+
+[MIT](LICENSE)

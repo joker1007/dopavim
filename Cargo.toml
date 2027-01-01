@@ -3,6 +3,7 @@ name = "dopavim"
 version = "0.1.0"
 edition = "2024"
 description = "Shader-soaked, synth-screaming Neovim GUI"
+license = "MIT"
 
 [dependencies]
 anyhow = "1"
