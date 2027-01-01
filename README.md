@@ -2,6 +2,10 @@
 
 A Neovim GUI that overdoses on dopamine. Rust + wgpu (WGSL) + real-time sound synthesis.
 
+https://github.com/user-attachments/assets/d7bbe6c4-fc5d-471d-88cc-5bce8b8d1dbd
+
+A one minute demo, best with sound on. **Contains flashing images.**
+
 - **Typing**: sparks in the colour of the text, characters that land in six different ways, screen shake. Key sounds follow the A minor pentatonic scale, so typing plays a melody
 - **Flying words**: about a hundred words, in English and Japanese, picked to suit what you type (brackets, digits, capitals, kanji, ...) and how fast you are going, with five kinds of motion
 - **Combo**: grows while you type in insert mode and breaks after a 3 second pause. Fireworks at 25 / 50 / 100 / 200 / 400 / 700 / 1000, then every 500
